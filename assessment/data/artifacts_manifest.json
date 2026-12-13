@@ -53,7 +53,7 @@
     {
       "path": "runs/v6_stability_gpt4omini.parquet",
       "category": "runs",
-      "size_bytes": 1475818
+      "size_bytes": 1477254
     },
     {
       "path": "runs/v6_stability_llama31_8b.parquet",
@@ -73,7 +73,7 @@
     {
       "path": "outputs/v3_lexical_summary.json",
       "category": "outputs",
-      "size_bytes": 642
+      "size_bytes": 665
     },
     {
       "path": "outputs/v4_dcq_summary_gemini25flash.json",
@@ -113,7 +113,7 @@
     {
       "path": "outputs/v6_stability_summary_gpt4omini.json",
       "category": "outputs",
-      "size_bytes": 2946
+      "size_bytes": 2954
     },
     {
       "path": "outputs/v6_stability_summary_llama31_8b.json",
@@ -178,7 +178,7 @@
     {
       "path": "logs/v6_stability_gpt4omini.jsonl",
       "category": "logs",
-      "size_bytes": 65454
+      "size_bytes": 66871
     },
     {
       "path": "logs/v6_stability_llama31_8b.jsonl",
