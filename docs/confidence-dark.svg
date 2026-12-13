@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Confidence in the risk verdict, XSum then BBC 2025: GPT-4o-mini 90 and 59 percent, Gemini 2.5 Flash 90 and 57 percent, Llama 3.1 8B 81 and 48 percent">
+<rect width="740" height="330" fill="#0d1117"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#efefef">Same risk level, much lower confidence on unseen news</text>
+<text x="20" y="52" font-size="13" fill="#9c9c9c">Confidence in the risk verdict, %</text>
+<rect x="20" y="68" width="12" height="12" rx="2" fill="#338ced"/><text x="38" y="79" font-size="13" fill="#efefef">XSum (widely available online)</text>
+<rect x="250" y="68" width="12" height="12" rx="2" fill="#e76624"/><text x="268" y="79" font-size="13" fill="#efefef">BBC News, June 2025 (after training cut-off)</text>
+<line x1="190" y1="98" x2="190" y2="312" stroke="#444444"/>
+<text x="178" y="124" font-size="14" font-weight="600" text-anchor="end" fill="#efefef">GPT-4o-mini</text>
+<text x="178" y="142" font-size="12" text-anchor="end" fill="#9c9c9c">HIGH on both</text>
+<path d="M190 104h428.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-428.0z" fill="#338ced"/>
+<text x="630.0" y="120" font-size="13" fill="#efefef">90%</text>
+<path d="M190 128h279.2a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-279.2z" fill="#e76624"/>
+<text x="481.2" y="144" font-size="13" fill="#efefef">59%</text>
+<text x="178" y="196" font-size="14" font-weight="600" text-anchor="end" fill="#efefef">Gemini 2.5 Flash</text>
+<text x="178" y="214" font-size="12" text-anchor="end" fill="#9c9c9c">HIGH on both</text>
+<path d="M190 176h428.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-428.0z" fill="#338ced"/>
+<text x="630.0" y="192" font-size="13" fill="#efefef">90%</text>
+<path d="M190 200h269.6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-269.6z" fill="#e76624"/>
+<text x="471.6" y="216" font-size="13" fill="#efefef">57%</text>
+<text x="178" y="268" font-size="14" font-weight="600" text-anchor="end" fill="#efefef">Llama 3.1 8B</text>
+<text x="178" y="286" font-size="12" text-anchor="end" fill="#9c9c9c">MODERATE on both</text>
+<path d="M190 248h384.8a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-384.8z" fill="#338ced"/>
+<text x="586.8" y="264" font-size="13" fill="#efefef">81%</text>
+<path d="M190 272h226.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-226.4z" fill="#e76624"/>
+<text x="428.4" y="288" font-size="13" fill="#efefef">48%</text>
+</svg>

@@ -1,4 +1,40 @@
-# Assessing Data Contamination Risk In Proprietary LLMs: A Reproducible Black-Box Detection Pipeline
+# Has an LLM already seen the test?
+
+Companies often choose language models by their benchmark scores. If the benchmark was in the model's training data, a high score may reflect memory instead of ability. With closed models, nobody outside the provider can check the training data.
+
+This project estimates that risk using only the model's API. Four detectors look for signs of contamination, then combine into a risk score, a confidence level and a management report.
+
+**[Project page](https://tatia-sl.github.io/contamination_pipeline/) · [XSum report](https://tatia-sl.github.io/contamination_pipeline/assessment/contamination_report.html) · [BBC 2025 report](https://tatia-sl.github.io/contamination_pipeline/assessment/contamination_report_bbc2025.html)**
+
+## Key results
+
+I tested three models on two news summarisation sets: XSum, a popular public benchmark (296 items), and BBC News articles from June 2025, published after the models' training cut-off (300 items).
+
+| Model | XSum: risk | XSum: confidence | BBC 2025: risk | BBC 2025: confidence |
+|---|---|---|---|---|
+| GPT-4o-mini | HIGH (0.60) | 90% | HIGH (0.65) | 59% |
+| Gemini 2.5 Flash | HIGH (0.60) | 90% | HIGH (0.60) | 57% |
+| Llama 3.1 8B | MODERATE (0.32) | 81% | MODERATE (0.32) | 48% |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/confidence-dark.svg">
+  <img alt="Confidence in the risk verdict falls from 81-90% on XSum to 48-59% on BBC News 2025, while risk levels stay the same" src="docs/confidence-light.svg" width="740">
+</picture>
+
+- **XSum is widely exposed.** Text from 97% of its test items turned up in public GitHub and Kaggle sources. For the BBC 2025 set it was 0%.
+- **Behaviour alone is not proof.** Risk levels stayed the same on articles the models could not have trained on. One-sentence summaries leave little room for variety, so the stability detector reacts to the task itself.
+- **Confidence catches this.** It fell from 81–90% to 48–59%, and the pipeline flagged conflicting evidence for both proprietary models.
+- **Refusals are not a clean result.** Llama refused 95% of the XSum memory tests, so the report marks that evidence as weak and does not treat it as "no contamination".
+
+**Limits:** three models, one type of task, and thresholds that have not been calibrated on models with known contamination. The score is a warning to investigate, not proof.
+
+**Setting to note:** the stability detector's `anchor_eps` was 0.15 for the reported XSum results and 0.0 for BBC 2025. Re-scoring the saved BBC outputs at 0.15 moves Llama 3.1 8B from MODERATE to HIGH; the other levels do not change.
+
+*MSc thesis, NOVA IMS, 2026: "Assessing Data Contamination Risk In Proprietary LLMs: A Reproducible Black-Box Detection Pipeline".*
+
+---
+
+# Technical documentation
 
 This repository contains an API-based pipeline for estimating potential benchmark contamination in large language models. The active versioned experiments are the XSum summarization benchmark and an isolated BBC2025 benchmark run with 300 frozen items. Earlier CCSum, BBC2024, XL-Sum, and exploratory artefacts have been moved under `legacy/`.
 
